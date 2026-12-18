@@ -14,7 +14,7 @@ We analyse synthetic data to attempt to answer a business question defined in th
 
 ### File Guide:
 - Main notebook file: (['vis_portfolio_project.ipynb'](https://github.com/FaatimahMajothi98/Data-Visualisation-Portfolio-Showcase/blob/master/vis_portfolio_project.ipynb))
-- PowerPoint slideshow: (To be added if needed)
+- PowerPoint slideshow: (['data_vis_plotly.pptx'](https://github.com/FaatimahMajothi98/Data-Visualisation-Portfolio-Showcase/blob/master/data_vis_plotly.pptx))
 - Dataset: (['social_media_sleep_stress_productivity_11000.csv'](https://github.com/FaatimahMajothi98/Data-Visualisation-Portfolio-Showcase/blob/master/Data/social_media_sleep_stress_productivity_11000.csv))
 
 
